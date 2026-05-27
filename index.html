@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movado Local Homepage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="promo" aria-label="promotions">
+      <button class="promo-arrow" aria-label="previous promotion">‹</button>
+      <p>PAY OVER TIME WITH affirm STARTING AT 0% APR</p>
+      <button class="promo-arrow" aria-label="next promotion">›</button>
+    </div>
+
+    <header class="site-header">
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="siteMenu">
+        <span></span>
+        <strong>MENU</strong>
+      </button>
+      <a class="brand" href="index.html" aria-label="Movado home">
+        <span class="anniversary">145</span>
+        <span class="wordmark">MOVADO</span>
+        <small>SWISS MADE SINCE 1881</small>
+      </a>
+      <nav class="utility" aria-label="header utility">
+        <button aria-label="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.4-4.4m2-5.1a7.1 7.1 0 1 1-14.2 0 7.1 7.1 0 0 1 14.2 0Z" /></svg>
+        </button>
+        <button aria-label="account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0m12-13a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" /></svg>
+        </button>
+        <button aria-label="shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 13H7L6 8Zm3 0a3 3 0 0 1 6 0" /></svg>
+        </button>
+      </nav>
+    </header>
+
+    <aside class="drawer" id="siteMenu" aria-hidden="true">
+      <button class="close-menu" id="closeMenu">Close</button>
+      <a href="collection.html">Shop Watches</a>
+      <a href="collection.html">Shop Jewelry</a>
+      <a href="collection.html">Men's</a>
+      <a href="collection.html">Women's</a>
+      <a href="collection.html">Collections</a>
+      <a href="collection.html">BOLD</a>
+      <a href="gifts.html">Gifts</a>
+      <a href="gifts.html">Find a Gift</a>
+      <a href="history.html">World Of Movado</a>
+    </aside>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <video autoplay muted loop playsinline poster="assets/hero-watch.webp" aria-label="Close-up video of a Movado BOLD Verso S watch">
+          <source src="assets/hero-video.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-copy">
+          <h1 id="hero-title">BOLD Verso S</h1>
+          <p>The sport-dress hybrid. Finely calibrated sophistication.</p>
+          <a href="collection.html" class="text-link">SHOP NOW</a>
+        </div>
+      </section>
+
+      <section class="editorial black" id="bold">
+        <div class="portrait">
+          <img src="assets/hero-watch.webp" alt="BOLD Verso S on wrist while driving" />
+        </div>
+        <article class="product-feature">
+          <img src="assets/bold-verso.webp" alt="BOLD Verso S bracelet watches in grey, gold tone, and black plating" />
+          <h2>BOLD Verso S</h2>
+          <p>Architectural silhouettes in three confident finishes.</p>
+          <a href="collection.html" class="text-link light">SHOP NOW</a>
+        </article>
+      </section>
+
+      <section class="split black">
+        <article class="product-feature">
+          <img src="assets/series-watches.webp" alt="Two Series 800 bracelet watches with blue and green dials" />
+          <h2>Series 800 Automatic</h2>
+          <p>The art of performance. 200-meter water resistance. Unidirectional dive bezel. Swiss Super-LumiNova.</p>
+          <a href="collection.html" class="text-link light">SHOP NOW</a>
+        </article>
+        <div class="portrait">
+          <img src="assets/series-wrist.webp" alt="Series 800 stainless steel bracelet watch with green dial" />
+        </div>
+      </section>
+
+      <section class="gift">
+        <img src="assets/gift-watch.webp" alt="BOLD Fusion watch with black silicone strap and skeleton chronograph dial" />
+        <div>
+          <h2>The Father's Day Gift Guide</h2>
+          <p>Modern icons, sharp chronographs, and Swiss-made pieces selected for lasting style.</p>
+          <a href="gifts.html" class="text-link">SHOP GIFTS</a>
+        </div>
+      </section>
+
+      <section class="carousel" aria-labelledby="favorites-title">
+        <h2 id="favorites-title">Movado Favorites</h2>
+        <div class="product-row">
+          <article>
+            <img src="assets/museum-classic.webp" alt="Black Museum Classic watch with leather strap and gold accents" />
+            <h3>Museum Classic</h3>
+            <p>$595</p>
+          </article>
+          <article>
+            <img src="assets/alta.webp" alt="Alta Centurion Chronograph watch with stainless steel bracelet" />
+            <h3>Alta Centurion</h3>
+            <p>$1,495</p>
+          </article>
+          <article>
+            <img src="assets/kingmatic.webp" alt="Heritage Kingmatic watch with black leather strap" />
+            <h3>Heritage Kingmatic</h3>
+            <p>$995</p>
+          </article>
+          <article>
+            <img src="assets/imperiale.webp" alt="Museum Imperiale watch with stainless steel bracelet and blue dial" />
+            <h3>Museum Imperiale</h3>
+            <p>$1,295</p>
+          </article>
+          <article>
+            <img src="assets/heritage.webp" alt="Heritage 1917 watch with brown strap and green square dial" />
+            <h3>Heritage 1917</h3>
+            <p>$895</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>MOVADO</strong>
+      <nav>
+        <a href="#">Customer Service</a>
+        <a href="#">Store Locator</a>
+        <a href="#">Privacy Center</a>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
